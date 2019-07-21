@@ -1,5 +1,9 @@
 Esta es la guía paso a paso para poner a funcionar el sistema LectorRFID y Receptor de tags Wifi.
 
+# Importante!!!
+La antena del Arduino UNO Wifi es muy delicada y se rompe de tocarla con la mano, por eso viene con esa caja transparente.
+El conector de antena del RFID es muy delicado, por lo que una vez conectado, fijar el cable muy muy bien a la placa, con pegamento o gomas, para no tirar del conector al manipularlo.
+
 # Router
 Crear una red en la banda 2.4 Ghz de nombre RFID y password rfidrfid
 
@@ -24,5 +28,10 @@ Conectarse a la red RFID.
 Puede ser que al conectar el arduino pida instalar alguna lubreria extra del Arduino UNO Wifi, instalarlas todas.
 3. Copy paste del código y subirlo al Arduino.
 
+## Antena
+
+Una vez comprobado que el lector lee (acercas un tag y pita) se procede a instalar la antena externa siguiendo las instrucciones en:
+https://learn.sparkfun.com/tutorials/simultaneous-rfid-tag-reader-hookup-guide/using-an-external-antenna
+Básicamente en ANT Select, quitar la gota de estaño de hacia la antena onboard y colocar una gota de estaño hacia el conector.
 
 
