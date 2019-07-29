@@ -11,6 +11,9 @@ Crear una red en la banda 2.4 Ghz de nombre RFID y password rfidrfid
 Instalar APK.
 Conectarse a la red RFID.
 Configurar Android para que no gire la pantalla.
+Link APK:
+https://github.com/aeracoop/RFID-Detector/raw/master/ReceptorRFID/build/receptorrfid_release_signed.apk
+
 
 # Lector RFID+Arduino
 
@@ -58,5 +61,4 @@ tagID: e20019740023251016dd
  rssi[-45] freq[924800] time[472] epc[E2 0 0 19 74 0 0 23 25 10 16 DD ]
 tagID: e20019740023251016dd
 Bad CRC
-
 
