@@ -30,7 +30,9 @@ https://github.com/aeracoop/RFID-Detector/raw/master/ReceptorRFID/build/receptor
 * WifiNina
 * Sparkfun Simultaneous RFID
 Puede ser que al conectar el arduino pida instalar alguna lubreria extra del Arduino UNO Wifi, instalarlas todas.
-3. Copy paste del código y subirlo al Arduino.
+3. Descargar el código descargando este fichero:
+* https://github.com/aeracoop/RFID-Detector/archive/master.zip
+4. En la carpeta RFID-Detector/WiFiRfidSender/ está el código para abrir y subir con Arduino.
 
 ## Antena
 
@@ -61,4 +63,3 @@ tagID: e20019740023251016dd
  rssi[-45] freq[924800] time[472] epc[E2 0 0 19 74 0 0 23 25 10 16 DD ]
 tagID: e20019740023251016dd
 Bad CRC
-
