@@ -33,7 +33,10 @@ Puede ser que al conectar el arduino pida instalar alguna lubreria extra del Ard
 
 Una vez comprobado que el lector lee (acercas un tag y pita) se procede a instalar la antena externa siguiendo las instrucciones en:
 * https://learn.sparkfun.com/tutorials/simultaneous-rfid-tag-reader-hookup-guide/using-an-external-antenna
+
+Antes de conectar el cable de antena, seguir las recomendaciones para no romper el conector:
+* https://learn.sparkfun.com/tutorials/three-quick-tips-about-using-ufl
+
 Básicamente en ANT Select, quitar la gota de estaño de hacia la antena onboard y colocar una gota de estaño hacia el conector.
 Una vez conectada la antena, se puede ir al código y cambiar la variable readPower a 2700 para potencia máxima. A partir de este momento el lector puede calentarse, no tenerlo encendido por varias horas por que puede calentarse demasiado.
-
 
