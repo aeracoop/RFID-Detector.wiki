@@ -5,7 +5,9 @@ Esta es la guía paso a paso para poner a funcionar el sistema LectorRFID y Rece
 * El conector de antena del RFID es muy delicado, por lo que una vez conectado, fijar el cable muy muy bien a la placa, con pegamento o gomas, para no tirar del conector al manipularlo.
 
 # Router
-Crear una red en la banda 2.4 Ghz de nombre RFID y password rfidrfid
+Crear una red en la banda 2.4 Ghz:
+* Nombre rfid
+* Password rfidrfid
 
 # Smartphone
 Instalar APK.
