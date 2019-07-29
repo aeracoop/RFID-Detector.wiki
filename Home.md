@@ -10,7 +10,7 @@ Crear una red en la banda 2.4 Ghz de nombre RFID y password rfidrfid
 # Smartphone
 Instalar APK.
 Conectarse a la red RFID.
-
+Configurar Android para que no gire la pantalla.
 
 # Lector RFID+Arduino
 
@@ -18,7 +18,7 @@ Conectarse a la red RFID.
 * Colocar el adhesivo térmico. Aislar bien el conector USB de Arduino que puede hacer contacto con la placa.
 * Soldar pines por abajo de la placa RFID.
 * Colocar el Switch en SW_UART.
-* La alimentación se debe realizar colocando 5V al pin +5V, y el negativo a GND. De esta manera con el BEC alimentamos el lector y el arduino a la vez.
+* La alimentación se debe realizar con un BEC de 5V. Medir el voltaje antes para asegurar no quemar la placa. Colocar 5V al pin +5V, y el negativo al pin GND. De esta manera con el BEC alimentamos el lector y el arduino a la vez.
 
 ## Software
 
@@ -39,4 +39,24 @@ Antes de conectar el cable de antena, seguir las recomendaciones para no romper 
 
 Básicamente en ANT Select, quitar la gota de estaño de hacia la antena onboard y colocar una gota de estaño hacia el conector.
 Una vez conectada la antena, se puede ir al código y cambiar la variable readPower a 2700 para potencia máxima. A partir de este momento el lector puede calentarse, no tenerlo encendido por varias horas por que puede calentarse demasiado.
+
+# Salida
+
+En un funcionamiento normal, se puede esperar esta salida:
+Welcome to WifiRFIDSender.
+Attempting to connect to SSID: 
+Casa Crespo 2.4GHz
+Connected to wifi
+SSID: Casa Crespo 2.4GHz
+IP Address: 192.168.0.197
+signal strength (RSSI):-67 dBm
+
+Waiting for a connection...
+Client connected.
+ rssi[-47] freq[925800] time[922] epc[E2 0 0 19 74 0 0 23 25 10 16 DD ]
+tagID: e20019740023251016dd
+ rssi[-45] freq[924800] time[472] epc[E2 0 0 19 74 0 0 23 25 10 16 DD ]
+tagID: e20019740023251016dd
+Bad CRC
+
 
