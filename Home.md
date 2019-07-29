@@ -15,9 +15,10 @@ Conectarse a la red RFID.
 # Lector RFID+Arduino
 
 ## Hardware:
-*  Colocar el adhesivo térmico. Aislar bien el conector USB de Arduino que puede hacer contacto con la placa.
+* Colocar el adhesivo térmico. Aislar bien el conector USB de Arduino que puede hacer contacto con la placa.
 * Soldar pines por abajo de la placa RFID.
 * Colocar el Switch en SW_UART.
+* La alimentación se debe realizar colocando 5V al pin +5V, y el negativo a GND. De esta manera con el BEC alimentamos el lector y el arduino a la vez.
 
 ## Software
 
@@ -31,7 +32,8 @@ Puede ser que al conectar el arduino pida instalar alguna lubreria extra del Ard
 ## Antena
 
 Una vez comprobado que el lector lee (acercas un tag y pita) se procede a instalar la antena externa siguiendo las instrucciones en:
-https://learn.sparkfun.com/tutorials/simultaneous-rfid-tag-reader-hookup-guide/using-an-external-antenna
+* https://learn.sparkfun.com/tutorials/simultaneous-rfid-tag-reader-hookup-guide/using-an-external-antenna
 Básicamente en ANT Select, quitar la gota de estaño de hacia la antena onboard y colocar una gota de estaño hacia el conector.
+Una vez conectada la antena, se puede ir al código y cambiar la variable readPower a 2700 para potencia máxima. A partir de este momento el lector puede calentarse, no tenerlo encendido por varias horas por que puede calentarse demasiado.
 
 
